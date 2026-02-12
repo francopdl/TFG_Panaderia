@@ -1,0 +1,14 @@
+# Requisitos del Sistema de Gestión de Panadería
+# Ejecutar: pip install -r requirements.txt
+
+# Tkinter viene incluido con Python 3.7+
+# SQLite3 viene incluido con Python 3.7+
+
+# Dependencias actuales:
+Pillow==10.0.0            # Para procesamiento de imágenes
+werkzeug==3.0.0           # Para seguridad de contraseñas
+
+# Dependencias opcionales para futuras mejoras:
+# openpyxl==3.9.0          # Para exportar a Excel
+# reportlab==4.0.0         # Para generar PDF
+# requests==2.27.0        # Para llamadas HTTP

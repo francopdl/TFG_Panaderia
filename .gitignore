@@ -1,0 +1,31 @@
+# Base de datos
+data/*.db
+data/__pycache__/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Reportes y logs
+*.log
+*.bak
+
+# Compilados
+dist/
+build/
+*.egg-info/
