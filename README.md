@@ -231,9 +231,7 @@ Este proyecto es de código abierto.
 
 Desarrollado para TFG (Trabajo Fin de Grado) - 2026
 
-## Soporte
 
-Para reportar errores o sugerencias, contactar al desarrollador.
 
 ---
 
